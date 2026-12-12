@@ -1,31 +1,41 @@
-<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=salesp07.salesp07" />
+<p align="center">
+  <img src="assets/banner.svg" alt="AI-Native Software Engineering" width="100%">
+</p>
 
-<h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Vlad+Sarnavskyi!;" />
-</h1>
+# Vladyslav Sarnavskyi
 
-<h3 align="center">A frontend developer from Ukraine🇺🇦/Sweden🇸🇪</h3>
+Software Engineer in Stockholm working on AI-powered products. I build mobile and full-stack applications and design how LLM-based features fit into them: prompts, context, tools and the code around them.
 
-<br/>
- 
-<div align="center"> 
-  <a href="mailto:sarnavsk2001@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" />
-  </a>
-  <a href="https://www.linkedin.com/in/vladertec/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank" />
-  </a>
-</div>
+## What I work on
 
- <hr/>
- 
-<h2 align="center">⚒️ Languages-Frameworks-Tools ⚒️</h2>
-<br/>
-<div align="center">
-    <img src="https://skillicons.dev/icons?i=react,bootstrap,mui,html,css,vscode,github,figma,git" />
-    <img src="https://skillicons.dev/icons?i=nodejs,python,javascript,typescript,express,mongodb,nextjs,mysql" /><br>
-</div>
+**AI engineering**
+- LLM-based workflows in production mobile apps, including real-time voice interaction with the OpenAI Realtime API and WebRTC
+- System prompts and prompt architecture that define how an in-app AI assistant behaves
+- Context management, function calling and structured outputs
+- Testing assistant behaviour in chat and refining prompts based on the results
 
-<br/>
-<hr/>
+**Software architecture and mobile development**
+- Cross-platform iOS and Android apps with React Native and TypeScript
+- Multi-tenant architecture, a shared codebase for two products and backward compatibility
+- Backend and API integration, authentication and state management
 
+**Agentic engineering**
+- Daily development with AI coding agents: Claude Code, OpenAI Codex and Cursor
+- Project instructions and skills for agents
+- Currently going deeper into context engineering, harness engineering and MCP
+
+## Recent work
+
+**Road Hero and BHeard** (2025-2026). Two commercial AI-powered incident reporting apps for iOS and Android. In Road Hero, built for the transport industry, incidents are reported by voice and processed with LLMs. BHeard is a newer and more universal version for organisations in other industries. The code is private, so this profile shows personal and earlier projects.
+
+## Stack
+
+TypeScript · React Native · React · Next.js · Node.js · PostgreSQL · Supabase · OpenAI API · OpenAI Realtime API · WebRTC · Git
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,postgres,supabase,tailwind,git,github" alt="Tech stack icons">
+</p>
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/vladertec/) · [Email](mailto:sarnavsk2001@gmail.com)
